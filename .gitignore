@@ -1,0 +1,21 @@
+# Environnement
+venv/
+.env
+venv_eval/
+
+# Données brutes (trop lourdes pour Git)
+data/raw/
+data/processed/
+data/qdrant_storage/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+
+
+
